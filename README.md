@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hey there 👋
 
-<!--
-**four-0-four/four-0-four** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m Sina, a software engineer who loves solving problems and building things that can help people. I personally believe that if you build something good with software, it can help many people since it is not physically constrained. I personally like knowing more and learning more. 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools & Tech
+
+- 💻 C#, ASP.NET Core, gRPC, REST
+- 🐳 Docker, Kubernetes, Grafana, CI/CD
+- ⚛️ React, TypeScript
+
+---
+
+## 🙋‍♂️ A Bit About Me
+
+- ⚽ I love soccer.
+- 🏋️ I go to the gym sometimes to lift weights.
+- 🧗 I’m getting into indoor climbing.
+- 🎲 I’m always up for a board game night.
+- 📚 I like reading books.
